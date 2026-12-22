@@ -1,0 +1,1 @@
+{"subdomain":"quartzlantern","domain":"thedev.me","email_or_discord":"humeta6651@gmail.com","github_username":"tom2126-512515125fa","description":"Personal email forwarding only (MX/TXT, no website)","records":{"MX":["mx1.forwardemail.net","mx2.forwardemail.net"],"TXT":["forward-email=1179229492@qq.com"]},"proxied":false}
